@@ -1,0 +1,4 @@
+Voor het shake event heb ik in de trein onderweg naar huis goed ingelezen in hoe het werkt. Ik ben begonnen met de term 'how to detect shake in javascript' en kwam uit bij de DeviceMotion Event. Nu is daar weinig informatie over te vinden behalve [op MDN](https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/DeviceMotionEvent). Hier werd ik echter niet veel wijzer, aangezien ik niet begreep hoe ik daarna verder kon. De codes die ik thuis had geprobeerd werkte niet. 
+
+In de trein kwam ik ook achter een al geschreven script. Dit werkte wel en daarom heb ik dit toegepast.
+Het laten vallen zoals gravity vond ik teveel gedoe dus heb ik de section een translate gegeven naar beneden
